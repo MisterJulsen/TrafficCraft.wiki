@@ -1,4 +1,3 @@
-# Traffic Lights
 This section is all about Traffic Lights. You will learn how to set them up, get an overview about all the features and get some examples with a step by step tutorial so you can try it out in your own world. This page will of course not cover every possibility, but it should give a general overview on how to use Traffic Lights.
 
 ## Blocks and Items
