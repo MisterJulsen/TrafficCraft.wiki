@@ -12,7 +12,7 @@ If you place down the block, it does nothing by default.
 
 This block can be used to control multiple traffic lights of a traffic light system. Of course you can assign each traffic light its own schedule. However, it will be difficult to synchronize all the traffic lights correctly so that the entire system works properly. That's exactly what the controller block is designed for.
 
-It is, so to speak, the central control unit of your system and controls all the linked traffic lights in the way you specified in the schedule. In addition, you can use redstone or traffic light rqeust buttons to start and stop the execution of the traffic light schedule. In complex traffic light systems, where players have many options for influence using buttons and switches, multiple controller blocks can also be connected to each other with Redstone, as each controller block outputs a signal via a comparator when the schedule is executed.
+It is, so to speak, the central control unit of your system and controls all the linked traffic lights in the way you specified in the schedule. In addition, you can use redstone or traffic light request buttons to start and stop the execution of the traffic light schedule. In complex traffic light systems, where players have many options for influence using buttons and switches, multiple controller blocks can also be connected to each other with Redstone, as each controller block outputs a signal via a comparator when the schedule is executed.
 
 ### Traffic Light Linker
 ![traffic_light_linker](https://github.com/MisterJulsen/TrafficCraft/assets/82165334/2ebdf422-dcc0-49b7-b3cb-c8e07c6a070a)
@@ -77,6 +77,22 @@ There are three different control types.
 
 > [!WARNING]
 > Traffic lights can only be controlled by a Traffic Light Controller when the remote mode is selected.
+
+## Redstone output
+The status of the traffic lights and the Traffic Light Controller block can be read using a Redstone Comparator.
+- The Traffic Light Controller emits a Redstone signal of 0 blocks when it is deactivated and 15 when it is active (regardless of which traffic lights are controlled).
+- Traffic lights emit a Redstone signal depending on the active signals (Red/Yellow/Green). The Redstone signal strength is as follows:
+
+| Active Signals | Redstone Strength (in blocks) |
+| - | - |
+| Off | 0 |
+| Red| 8 |
+| Yellow | 4 |
+| Green | 2 |
+| Red/Yellow | 12 |
+| Red/Green | 10 |
+| Yellow/Green | 6 |
+| All | 14 |
 
 ## How to set up a Traffic Light Schedule
 If you want to create a working traffic light system, for example for your road crossings, then you have to create a traffic light schedule.
